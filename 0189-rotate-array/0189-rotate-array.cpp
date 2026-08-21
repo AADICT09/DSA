@@ -1,7 +1,8 @@
 class Solution {
 public:
     void rotate(vector<int>& nums, int k) {
-        if(k >= nums.size()){
+        if (nums.empty()) return;
+        else if(k >= nums.size()){
             k = k%nums.size();
         }
         vector<int> v1,v2;
