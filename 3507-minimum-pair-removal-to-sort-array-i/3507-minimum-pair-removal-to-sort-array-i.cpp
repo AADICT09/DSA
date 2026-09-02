@@ -15,7 +15,7 @@ public:
             int minSum = INT_MAX;
             int index = 0;
 
-            // Find leftmost adjacent pair with minimum sum
+            
             for (int i = 0; i < nums.size() - 1; i++) {
                 int sum = nums[i] + nums[i + 1];
 
@@ -25,7 +25,7 @@ public:
                 }
             }
 
-            // Replace nums[index] and nums[index + 1] with their sum
+            
             nums[index] = minSum;
             nums.erase(nums.begin() + index + 1);
 
