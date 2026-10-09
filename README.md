@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/AADICT09/DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/AADICT09/DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/AADICT09/DSA/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/AADICT09/DSA/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/AADICT09/DSA/tree/master/0485-max-consecutive-ones) |
@@ -16,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/AADICT09/DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/AADICT09/DSA/tree/master/1838-frequency-of-the-most-frequent-element) |
 ## Greedy
 |  |
@@ -37,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/AADICT09/DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/AADICT09/DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/AADICT09/DSA/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/AADICT09/DSA/tree/master/0283-move-zeroes) |
 ## Math
