@@ -5,16 +5,16 @@ public:
         int i = 0 ; 
         int n = 1;
         for(int j =1 ; j< nums.size();j++){
-            if(nums[i]==nums[j]&&c<2&&nums[i]<=nums[j]){
+            if(nums[i]==nums[j]&&c<2){
                 nums[i+1]= nums[i];
                 i++;
                 c++;
                 n++;
             }
-            else if(nums[i]==nums[j]&&c>=2&&nums[i]<=nums[j]){
+            else if(nums[i]==nums[j]&&c>=2){
                 c++;
             }
-            else if(nums[i]<=nums[j]){
+            else{
                 c =1;
                 nums[i+1] = nums[j];
                 i++;
