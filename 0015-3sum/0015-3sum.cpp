@@ -19,24 +19,16 @@ public:
                     anal.push_back({nums[i],nums[j],nums[k]});
                     j++;
                     k--;
-                                    while(j<k&&nums[j]==nums[j-1]){
-                    j++;
-                }
+                    while(j<k&&nums[j]==nums[j-1]){
+                    j++; }
                 while(j<k&&nums[k]==nums[k+1]){
-                    k--;
-                }
-                }
-                else if(sum < target){
-                    j++;
-                }
+                 k--; }}
+                else if(sum < target) j++;
                 else k--;
 
 
             }
-
-
         }
-        return anal;
-        
+        return anal;  
     }
 };
