@@ -1,17 +1,27 @@
 class Solution {
 public:
     int totalFruit(vector<int>& fruits) {
-        int a = -1, b = -1;      // the two fruit types in the window
-        int cur = 0;             // length of current window
-        int lastRun = 0;         // length of the trailing run of fruit b
-        int res = 0;
-        for (int f : fruits) {
-            if (f == a || f == b) cur++;
-            else cur = lastRun + 1;   // drop the older type, keep trailing run
-            if (f == b) lastRun++;
-            else { lastRun = 1; a = b; b = f; }
-            res = max(res, cur);
+       int l = 0 ; 
+       int h = 0 ;
+       int n = fruits.size(); 
+       unordered_map < int , int> m ;
+       int res = INT_MIN;
+       while(h<n){
+        m[fruits[h]]++;
+        while(m.size()>2){
+            m[fruits[l]]--;
+            if(m[fruits[l]]==0){
+                m.erase(fruits[l]);
+            }
+            l++;
         }
-        return res;
+        int len = h-l+1;
+        res = max(len,res);
+        h++;
+
+       }
+       if(res== INT_MIN) return -1;
+       return res;
+        
     }
 };
